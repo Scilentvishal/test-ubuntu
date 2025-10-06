@@ -1,0 +1,67 @@
+﻿{
+    "validateAPIDetails": {
+        "api": "https://api.invincibleocean.com/invincible/",
+        "clientId": "c2afd3a39b5751f94543ec7a8da4b280:221d56e51c34058bf21d133ce12c93b5",
+        "secretKey": "PLyqyLvm5BpJcMCydxXtaXKEda2A6o2HzRyuTB6nmBDEjIL6zqv7xyw3Sw4XwYG6s",
+        "prodApiKey": "AatheshAnalyticsProd-production-x66bB",
+        "prodSandbox" :"Aatheshanalytics-sandbox-Vd9lo",
+        "IDFY_ACCOUNT_ID": "6f4c8a678ae7/74bde511-28ce-4171-a081-aedf88ec2624",
+        "IDFY_API_KEY": "ae480af3-10ea-4db7-bb61-e5606ceb5ca8"
+    },
+    "APIPrices": {
+        "PAN": 30,
+        "DL": 30,
+        "GST": 30,
+        "VOTER": 30,
+        "AADHAR_BASIC": 30,
+        "AADHAR_INITIAL": 30,
+        "GEN_AADHAR_OTP": 0,
+        "MOBILE_TO_UDYAM_NUMBER": 20,
+        "AADHAR_OTP": 30,
+        "RC": 30,
+        "CREDITSCORE": 30,
+        "MOBILE_TO_UAN": 30,
+        "PAN_TO_UDYAM": 30,
+        "UDYAM": 30,
+        "PASSPORT": 30,
+        "CREDIT_SCORE": 1000,
+        "COMPANYDETAILS": 30,
+        "MOBILE_TO_EPFO": 30,
+        "EMPLOYMENT_HISTORY_BY_UAN": 0,
+        "CRIME": 2000
+    },
+    "perplexityDetails": {
+        "url": "https://api.perplexity.ai/",
+        "key": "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",
+        "model":"sonar-pro"
+    },
+    "raz_key": "rzp_live_nQYXzHuVPhoqQ6",
+    "raz_sec": "G2qj1zbZuntGmIxQovB3HmrX",
+    "extDomain": "https://kyc-api.surepass.io/api/v1/bulk-solver/",
+    "extToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcxMDkzOTUyMCwianRpIjoiMjFjNzUxNjgtNGZlNi00OGZiLTg4YzktNTc2YTUwY2M1ZWQ4IiwidHlwZSI6ImFjY2VzcyIsImlkZW50aXR5IjoiZGV2LmFhdGhlc2hhbmFseXRpY3NAc3VyZXBhc3MuaW8iLCJuYmYiOjE3MTA5Mzk1MjAsImV4cCI6MjAyNjI5OTUyMCwidXNlcl9jbGFpbXMiOnsic2NvcGVzIjpbInVzZXIiXX19.Ro9O52UTCJ9DbFacTCMgpd1SYkDzXPxXDekh5HfxFnM",
+    "tokenExp": "100m",
+    "database": {
+        "host": "162.241.226.118",
+        "port": 3306,
+        "user": "verifiit_msme_api",
+        "password": "msme_api@123456789",
+        "database": "verifiit_msme_api"
+    },
+    "prodDatabase": {
+        "host": "162.241.226.118",
+        "port": 3306,
+        "user": "verifiit_msme_api",
+        "password": "msme_api@123456789",
+        "database": "verifiit_msme_api"
+    },
+    "secret": "THIS IS USED TO SIGN AND VERIFY JWT TOKENS, REPLACE IT WITH YOUR OWN SECRET, IT CAN BE ANY STRING",
+    "emailFrom": "info@verifyme.ai",
+    "smtpOptions": {
+        "host": "smtpout.secureserver.net",
+        "port": 465,
+        "auth": {
+            "user": "info@verifyme.ai",
+            "pass": "wewjy6-hovnuj-puFnaj"
+        }
+    }
+}

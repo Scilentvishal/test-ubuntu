@@ -1,0 +1,31 @@
+# Use Node.js with Debian base (needed for Playwright dependencies)
+FROM node:18-bullseye
+
+# Install system dependencies for Chromium
+RUN apt-get update && apt-get install -y \
+    libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 \
+    libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 \
+    libxfixes3 libxrandr2 libgbm1 libasound2 \
+    fonts-liberation libappindicator3-1 xdg-utils wget gnupg \
+    && rm -rf /var/lib/apt/lists/*
+
+# Set working directory
+WORKDIR /app
+
+# Copy package.json and package-lock.json
+COPY package*.json ./
+
+# Install Node dependencies
+RUN npm install
+
+# Install Playwright with Chromium
+RUN npx playwright install --with-deps chromium
+
+# Copy the rest of the app
+COPY . .
+
+# Expose port (App Platform will map automatically)
+EXPOSE 8080
+
+# Start your app
+CMD ["npm", "start"]
